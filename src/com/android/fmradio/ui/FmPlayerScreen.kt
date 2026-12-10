@@ -1529,7 +1529,7 @@ private fun BottomControlsBar(
                 checked = false,
                 onCheckedChange = { onRecordClick() },
                 shapes = ButtonGroupDefaults.connectedLeadingButtonShapes(),
-                colors = ToggleButtonDefaults.tonalToggleButtonColors(
+                colors = ToggleButtonDefaults.toggleButtonColors(
                     containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
                     contentColor = MaterialTheme.colorScheme.onSurfaceVariant
                 ),
@@ -1577,7 +1577,7 @@ private fun BottomControlsBar(
                 onCheckedChange = { onOpenFavoritesClick() },
                 enabled = controlsEnabled,
                 shapes = ButtonGroupDefaults.connectedTrailingButtonShapes(),
-                colors = ToggleButtonDefaults.tonalToggleButtonColors(
+                colors = ToggleButtonDefaults.toggleButtonColors(
                     containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
                     contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
                     disabledContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.38f),
